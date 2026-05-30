@@ -24,12 +24,12 @@ if __name__ == '__main__':
     # foundation of 9 digits
     numberSet = [2, 3, 5, 7]
     primes = [2, 3, 5, 7]
-    primes_to_generate = 200
+    primes_to_generate = 1000
 
     # how much of 3.1415 mirror is used (2 is none, 4 is 15, 6 is 14, 8 is 3)
     spin_flip = [2, 4, 6, 8]
 
-    # generate about 25 primes to test
+    # generate 1000 primes to test
     while len(primes) <= primes_to_generate:
         spin_options = [None] * len(spin_flip)
         current_number = numberSet[-1]
