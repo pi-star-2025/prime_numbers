@@ -31,9 +31,6 @@ if __name__ == '__main__':
 
     # generate 1000 primes to test
     while len(primes) <= primes_to_generate:
-        option = current_number + spin
-        if option not in numberSet:
-            numberSet.append(option)
         spin_options = [None] * len(spin_flip)
         current_number = numberSet[-1]
         current_prime = primes[-1]
@@ -42,7 +39,9 @@ if __name__ == '__main__':
         spin_flip = adjust_mirror(primes, spin_flip)
 
         for spin in spin_flip:
-            numberSet.append(current_number + spin)
+            option = current_number + spin
+            if option not in numberSet:
+                numberSet.append(option)
             spin_options = [current_prime + spin for spin in spin_flip]
 
         for index, option in enumerate(spin_options):
